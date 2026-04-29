@@ -1,0 +1,14 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1777499339
+icon.svg::CompressedTexture2D::7037474705535686364::1777398525::1777399763::1::::<><>::
+::res://Battlefield/::1777498435
+battlefield.gd::GDScript::-1::1777494755::0::1::::<>Node2D<>::
+battlefield.tscn::PackedScene::1089435336539166261::1777498411::0::1::::<><>::uid://dnxsd4ntd7c1p::::res://Battlefield/Terrain/desert.png<>res://Battlefield/battlefield.gd<>uid://d105ev6oaholx::::res://Battlefield/Terrain/water.png<>uid://bik8dij1wkkxt::::res://Battlefield/Mech/mech.tscn<>res://Battlefield/Terrain/terrain.gd
+::res://Battlefield/Mech/::1777498435
+mech.gd::GDScript::-1::1777494809::0::1::::Mech<>Area2D<>::
+mech.tscn::PackedScene::2970584663782132601::1777498139::0::1::::<><>::res://Battlefield/Mech/mech.gd<>uid://c7jagelceang3::::res://icon.svg
+::res://Battlefield/Terrain/::1777498435
+desert.png::CompressedTexture2D::8120297514096764635::1777416845::1777490539::1::::<><>::
+terrain.gd::GDScript::-1::1777494324::0::1::::<>TileMapLayer<>::
+water.png::CompressedTexture2D::9037611233993930621::1777416832::1777490539::1::::<><>::
+::res://workingAssets/::1777498435
